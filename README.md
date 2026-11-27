@@ -28,7 +28,7 @@ The simulation requires two separate nodes running simultaneously. You will need
 **Terminal 1: Start the Simulator Window**
 Ensure you have sourced your workspace, then run:
 ```bash
-ros2 run arbsim arbsim_node
+ros2 run arbsim arbsim_bridge
 ```
 *This will open the Pygame window displaying the drone on the ground.*
 
